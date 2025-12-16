@@ -1,3 +1,4 @@
-“Receta de torta de frutilla”.
+“Receta de torta de frutilla y
+Receta de torta de chocolate”.
 
 
